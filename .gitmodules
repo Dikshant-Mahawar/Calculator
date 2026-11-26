@@ -1,0 +1,3 @@
+[submodule "vendor/envsubst"]
+	path = vendor/envsubst
+	url = https://github.com/drone/envsubst.git
